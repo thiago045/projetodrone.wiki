@@ -64,3 +64,6 @@ O projeto 3D foi feito no software solid edge e pode ser implementado em uma imp
 Os motores utilizados foram adquiridos no mercado livre e comprados em um kit para drone Syma X5.
  
 
+link para baixar os arquivos 3d e da placa
+
+https://drive.google.com/drive/folders/1SbIifeUDNtIDwXhCFXAo1O3NE0bMHk1v
