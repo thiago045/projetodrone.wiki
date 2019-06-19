@@ -5,6 +5,9 @@ Thiago Lima Soares
 
 
 1-	Código Fonte:
+O primeiro passo é realizar a leitura do sensor através do pacote kalman do arduino, ele é capaz de realizar a leitura MPU6050 e filtrar os ruidos da vibração do motor como mostrado no trecho de código abaixo.
+
+
 O código fonte é capaz de realizar a leitura do MPU 6050 e filtragem dos dados através do filtro de kalman integrado ao filtro complementar. Dessa forma é possível filtrar boa parte dos ruídos de vibração causados pelos motores. Além disso o algoritmo tem dois controladores PID que agem nos 4 motores para controlar a angulação em X e Y.
 
 O PID foi realizado através de PWM, com o sinal do PWM inserido na porta de mosfets do tipo SMD. Como foi utilizado ESP32 para o projeto, o PWM foi feito através do comando “ledcWrite”. O código também utiliza a conectividade WIFI da ESP 32 com a conexão feita de forma direta com smartphone android utilizando o aplicativo TCP cliente. Através do aplicativo é possível enviar strings para a ESP32 que são tratados e transformados em comandos. Os comandos estão na tabela abaixo.
